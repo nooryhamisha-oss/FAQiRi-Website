@@ -1,0 +1,1 @@
+export default function About(){return <section className="page container"><h1>About FAQiRi</h1><div className="card"><p>FAQiRi is a modern online marketplace initiative focused on making product discovery and shopping more convenient.</p><p className="muted">Add the approved company story, mission, vision and verified timeline here before publishing.</p></div></section>}
