@@ -1,0 +1,14 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap");
+
+.ai-assistant {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+.ai-assistant[lang="fa"] {
+  font-family: Vazirmatn, Tahoma, sans-serif;
+}
+
+.ai-assistant button,
+.ai-assistant input {
+  font-family: inherit;
+}
